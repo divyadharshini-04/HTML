@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management System</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>Employee Management System</h1>
+
+    <!-- Add Button -->
+    <div class="button-container">
+        <button class="add-btn">Add Employee</button>
+    </div>
+
+    <div class="container">
+
+        <!-- Employee Input Table -->
+        <div class="form-section">
+            <h2>Add Employee Details</h2>
+
+            <table class="form-table">
+                <tr>
+                    <td>Employee ID</td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>Name</td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>Date of Birth</td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr>
+                    <td>Department</td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>Skill</td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td>Password</td>
+                    <td><input type="password"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <button class="save-btn">Save</button>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- Display Table -->
+        <div class="display-section">
+            <h2>Employee Records</h2>
+
+            <table class="display-table">
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>DOB</th>
+                    <th>Department</th>
+                    <th>Skill</th>
+                    <th>Action</th>
+                </tr>
+
+                <tr>
+                    <td>101</td>
+                    <td>Anandha Kumar</td>
+                    <td>2003-05-27</td>
+                    <td>IT</td>
+                    <td>python</td>
+                    <td class="action-buttons">
+    <button class="edit-btn">Edit</button>
+    <button class="delete-btn">Delete</button>
+</td>
+                </tr>
+                <tr>
+                    <td>102</td>
+                    <td>Divya Dharshini</td>
+                    <td>2008-07-04</td>
+                    <td>HR</td>
+                    <td>java</td>
+                    <td class="action-buttons">
+    <button class="edit-btn">Edit</button>
+    <button class="delete-btn">Delete</button>
+</td>
+                </tr>
+
+            </table>
+        </div>
+
+    </div>
+
+</body>
+</html>
